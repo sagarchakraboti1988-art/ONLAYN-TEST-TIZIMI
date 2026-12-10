@@ -1,1 +1,25 @@
+document.getElementById("score").textContent =
+        score + " / " + questions.length;
 
+    document.getElementById("percent").textContent =
+        "Natija: " + percent + "%";
+
+    document.getElementById("message").textContent =
+        score >= 8 ? "Ajoyib natija!" :
+        score >= 5 ? "Yaxshi natija!" :
+        "Yana mashq qiling!";
+});
+
+function restartTest() {
+    document.getElementById("result").style.display = "none";
+    document.getElementById("testForm").style.display = "block";
+    document.getElementById("testForm").reset();
+    showQuestions();
+}
+
+showQuestions();
+
+</script>
+
+</body>
+</html>
