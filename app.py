@@ -80,11 +80,12 @@ button {
 {% if score is none %}
 <form method="POST">
 {% for q in questions %}
+{% set q_index = loop.index0 %}
 <div class="question">
 <b>{{ loop.index }}. {{ q.question }}</b><br><br>
 {% for option in q.options %}
 <label>
-<input type="radio" name="q{{ loop.index0 }}"
+<input type="radio" name="q{{ q_index }}"
 value="{{ option }}" required>
 {{ option }}
 </label><br>
